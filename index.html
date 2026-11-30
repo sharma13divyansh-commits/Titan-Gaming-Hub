@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TITAN GAMING HUB</title>
+
+  <!-- Google Fonts: Orbitron, Rajdhani, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Orbitron:wght@500;600;700;800;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Cyberpunk Neon Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       STICKY NAVIGATION BAR
+       ========================================================================== -->
+  <header class="site-header">
+    <div class="container header-container">
+      <!-- Brand Identity -->
+      <a href="#home" class="brand-link" title="Titan Gaming Hub">
+        <div class="brand-logo-wrap">
+          <img src="assets/images/titan-logo.jpg" alt="Titan Gaming Hub Official Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-info">
+          <div class="brand-title">TITAN <span>GAMING</span> HUB</div>
+          <div class="brand-tagline">Uttam Nagar • Delhi</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#featured-game" class="nav-link">Featured Game <span class="nav-badge-gta">GTA 6</span></a></li>
+          <li><a href="#setups" class="nav-link">Setups</a></li>
+          <li><a href="#games" class="nav-link">Games</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Action Controls -->
+      <div class="header-actions">
+        <!-- Audio Synthesizer Toggle -->
+        <button id="soundToggleBtn" class="sound-toggle-btn" title="Toggle Cyber Sound FX" aria-label="Toggle Sound Effects">
+          <i class="fa-solid fa-volume-xmark"></i>
+        </button>
+
+        <!-- Prominent Neon Booking CTA -->
+        <button class="btn btn-primary btn-sm header-cta open-booking-modal">
+          <i class="fa-brands fa-whatsapp"></i> BOOK NOW
+        </button>
+
+        <!-- Mobile Menu Hamburger Button -->
+        <button id="mobileNavToggle" class="mobile-nav-toggle" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawer" class="mobile-drawer">
+    <ul class="mobile-nav-links">
+      <li><a href="#home" class="mobile-nav-link"><span>Home</span> <i class="fa-solid fa-angle-right"></i></a></li>
+      <li><a href="#featured-game" class="mobile-nav-link"><span>Featured Game (GTA 6)</span> <span class="nav-badge-gta">HOT</span></a></li>
+      <li><a href="#setups" class="mobile-nav-link"><span>Gaming Setups</span> <i class="fa-solid fa-angle-right"></i></a></li>
+      <li><a href="#games" class="mobile-nav-link"><span>Games Collection</span> <i class="fa-solid fa-angle-right"></i></a></li>
+      <li><a href="#pricing" class="mobile-nav-link"><span>Pricing List</span> <i class="fa-solid fa-angle-right"></i></a></li>
+      <li><a href="#experience" class="mobile-nav-link"><span>Gaming Experience</span> <i class="fa-solid fa-angle-right"></i></a></li>
+      <li><a href="#gallery" class="mobile-nav-link"><span>Real Shop Gallery</span> <i class="fa-solid fa-angle-right"></i></a></li>
+      <li><a href="#reviews" class="mobile-nav-link"><span>Customer Reviews</span> <i class="fa-solid fa-angle-right"></i></a></li>
+      <li><a href="#contact" class="mobile-nav-link"><span>Location & Contact</span> <i class="fa-solid fa-angle-right"></i></a></li>
+    </ul>
+    <div style="margin-top: auto; display: flex; flex-direction: column; gap: 0.75rem;">
+      <button class="btn btn-primary open-booking-modal" style="width: 100%;">
+        <i class="fa-brands fa-whatsapp"></i> BOOK SESSION ENQUIRY
+      </button>
+      <a href="tel:9785466532" class="btn btn-outline" style="width: 100%;">
+        <i class="fa-solid fa-phone"></i> CALL 9785466532
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==========================================================================
+         3. CINEMATIC HERO SECTION
+         ========================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="hero-glow-sphere-1"></div>
+      <div class="hero-glow-sphere-2"></div>
+
+      <div class="container hero-grid">
+        <!-- Hero Left Column: Brand & Headlines -->
+        <div class="hero-content">
+          <div class="hero-badge-row">
+            <div class="live-status-pill">
+              <span class="status-dot"></span> OPEN TODAY: 10:00 AM – 10:00 PM
+            </div>
+            <div class="hero-location-pill">
+              <i class="fa-solid fa-location-dot"></i> Near Tikona Park, Uttam Nagar
+            </div>
+          </div>
+
+          <h1 class="hero-headline">
+            ENTER THE NEXT LEVEL <span class="hero-headline-gradient">OF GAMING.</span>
+          </h1>
+
+          <div class="hero-subheadline">
+            Your Ultimate Gaming Destination in <span>Uttam Nagar.</span>
+          </div>
+
+          <p class="hero-description">
+            Step into West Delhi’s premier cyberpunk gaming lounge equipped with 4K PlayStation 5 stations, high-refresh displays, precision racing simulators, and luxury comfort seating. Designed by gamers, for gamers.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg open-booking-modal" data-book-setup="PlayStation 5" data-book-duration="1 Hour">
+              <i class="fa-brands fa-whatsapp"></i> BOOK YOUR SESSION
+            </button>
+            <a href="#setups" class="btn btn-outline btn-lg">
+              <i class="fa-solid fa-gamepad"></i> EXPLORE OUR SETUPS
+            </a>
+          </div>
+
+          <!-- Quick Hardware Specs Ribbon -->
+          <div class="hero-specs-ribbon">
+            <div class="spec-item">
+              <div class="spec-icon-box"><i class="fa-solid fa-tv"></i></div>
+              <div class="spec-text">
+                <span class="spec-title">PS5 & 4K HDR</span>
+                <span class="spec-desc">Next-Gen Visuals</span>
+              </div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-icon-box" style="background: rgba(0, 217, 255, 0.12); border-color: rgba(0, 217, 255, 0.3); color: var(--neon-blue);"><i class="fa-solid fa-gauge-high"></i></div>
+              <div class="spec-text">
+                <span class="spec-title">RACING WHEEL</span>
+                <span class="spec-desc">Force Feedback Sim</span>
+              </div>
+            </div>
+            <div class="spec-item">
+              <div class="spec-icon-box" style="background: rgba(255, 43, 214, 0.12); border-color: rgba(255, 43, 214, 0.3); color: var(--neon-magenta);"><i class="fa-solid fa-couch"></i></div>
+              <div class="spec-text">
+                <span class="spec-title">LOUNGE SEATING</span>
+                <span class="spec-desc">Plush Sofas & Chiller</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Cinematic Featured Game Artwork Card -->
+        <div class="hero-visual">
+          <div class="hero-stage-card">
+            <div class="hero-corner-decor hero-corner-tl"></div>
+            <div class="hero-corner-decor hero-corner-br"></div>
+
+            <div class="hero-stage-floating-badge">
+              <i class="fa-solid fa-fire"></i> FEATURED SHOWCASE
+            </div>
+
+            <div class="hero-stage-artwork">
+              <img src="assets/images/game-gta6.jpg" alt="Grand Theft Auto VI Artwork at Titan Gaming Hub">
+              <div class="hero-stage-gradient-overlay"></div>
+            </div>
+
+            <div class="hero-stage-footer">
+              <div class="hero-stage-meta">
+                <span class="hero-stage-tag">FLAGSHIP TITLE • TITAN GAMING HUB</span>
+                <span class="hero-stage-title">GRAND THEFT AUTO VI</span>
+              </div>
+              <a href="#featured-game" class="btn btn-cyan btn-sm">
+                VIEW DETAILS <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Real Shop Experience Floating Badge -->
+          <div class="hero-floating-shop-pill">
+            <img src="assets/images/titan-interior-ps5.jpg" alt="Titan Gaming Hub Interior Setup" class="pill-thumb">
+            <span>Verified PS5 & Racing Lounge Setups Inside</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         4. FEATURED GAME — GTA 6 SPECIAL SECTION
+         ========================================================================== -->
+    <section id="featured-game" class="section-spacing gta6-section">
+      <div class="container">
+        <div class="gta6-container-box">
+          <div class="gta6-layout">
+            <!-- Left Media Showcase -->
+            <div class="gta6-media-stack">
+              <div class="gta6-main-card">
+                <img src="assets/images/game-gta6.jpg" alt="GTA 6 Key Artwork">
+                <div class="gta6-sub-badge">
+                  <div class="sub-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                  <div class="sub-text">Official Vice City Artwork & Storefront Featured Display at Titan Gaming Hub</div>
+                </div>
+              </div>
+
+              <!-- Real Storefront Entrance GTA 6 Wrap Thumbnail -->
+              <div class="gta6-storefront-thumb" title="Actual Titan Gaming Hub Storefront with GTA 6 Wrap">
+                <img src="assets/images/titan-front-gta6.jpg" alt="Titan Gaming Hub Storefront Entrance GTA 6 Wrap">
+                <div class="gta6-storefront-label">REAL SHOP FRONT</div>
+              </div>
+            </div>
+
+            <!-- Right Headline & Information -->
+            <div class="gta6-info-col">
+              <div class="section-tag magenta">
+                <i class="fa-solid fa-star"></i> THE MOST ANTICIPATED GAME IN HISTORY
+              </div>
+
+              <h2 class="gta6-heading">
+                THE WAIT IS OVER. <span class="accent-text">THE EXPERIENCE STARTS HERE.</span>
+              </h2>
+
+              <p class="gta6-desc">
+                Get ready for the next generation of open-world gaming at Titan Gaming Hub.
+              </p>
+
+              <!-- Feature highlights -->
+              <div class="gta6-feature-list">
+                <div class="gta6-feature-item">
+                  <i class="fa-solid fa-bolt"></i> 4K HDR Next-Gen Graphics
+                </div>
+                <div class="gta6-feature-item">
+                  <i class="fa-solid fa-headphones"></i> Immersive 3D Spatial Audio
+                </div>
+                <div class="gta6-feature-item">
+                  <i class="fa-solid fa-gamepad"></i> PS5 DualSense Haptic Feedback
+                </div>
+                <div class="gta6-feature-item">
+                  <i class="fa-solid fa-couch"></i> Luxury Lounge Experience
+                </div>
+              </div>
+
+              <!-- Owner Confirmation Notice / Accurate Disclaimer -->
+              <div class="gta6-clarification-notice">
+                <i class="fa-solid fa-circle-info"></i>
+                <p>
+                  <strong>Launch Availability Notice:</strong> Grand Theft Auto VI is featured as Titan Gaming Hub's flagship title. Playable availability will commence immediately upon Rockstar Games' official release and hub confirmation. Pre-book your launch week gaming session enquiry today!
+                </p>
+              </div>
+
+              <!-- GTA 6 Action CTA -->
+              <button class="btn btn-primary btn-lg open-booking-modal" data-book-setup="PlayStation 5" data-book-type="Single Player" data-book-duration="1 Hour">
+                <i class="fa-brands fa-whatsapp"></i> BOOK YOUR GAMING SESSION
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         5. GAMING SETUPS & CONSOLES
+         ========================================================================== -->
+    <section id="setups" class="section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag cyan">
+            <i class="fa-solid fa-microchip"></i> BATTLE-READY HARDWARE
+          </div>
+          <h2 class="section-title">
+            GAMING SETUPS <span class="text-gradient-purple">&amp; CONSOLES</span>
+          </h2>
+          <p class="section-subtitle">
+            Experience peak console performance with high-definition screens, low input latency, ergonomic seating, and multi-controller battle stations.
+          </p>
+        </div>
+
+        <div class="setups-grid">
+          <!-- Card 1: PlayStation 5 -->
+          <div class="setup-card featured-setup">
+            <div class="setup-img-wrap">
+              <div class="setup-badge-top ps5"><i class="fa-brands fa-playstation"></i> PS5 PRO EXPERIENCE</div>
+              <!-- Real shop photograph showing PS5 setup -->
+              <img src="assets/images/titan-interior-ps5.jpg" alt="PlayStation 5 setup at Titan Gaming Hub">
+            </div>
+            <div class="setup-body">
+              <h3 class="setup-title">PlayStation 5</h3>
+              <p class="setup-summary">
+                Next-generation console gaming engineered for stunning 4K visuals, blazing-fast SSD loading, and adaptive trigger realism.
+              </p>
+              <ul class="setup-specs-list">
+                <li><i class="fa-solid fa-circle-check"></i> Next-generation console gaming</li>
+                <li><i class="fa-solid fa-circle-check"></i> Premium gaming experience</li>
+                <li><i class="fa-solid fa-circle-check"></i> Multiplayer and single-player sessions</li>
+                <li><i class="fa-solid fa-circle-check"></i> DualSense wireless haptics</li>
+              </ul>
+              <div class="setup-pricing-preview">
+                <div class="setup-rate-box">
+                  <span class="setup-rate-label">Rates Start At</span>
+                  <span class="setup-rate-val">₹70 <span>/ 30 min</span></span>
+                </div>
+                <button class="btn btn-cyan btn-sm open-booking-modal" data-book-setup="PlayStation 5" data-book-duration="1 Hour">
+                  <i class="fa-brands fa-whatsapp"></i> BOOK PS5
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2: PlayStation 4 -->
+          <div class="setup-card">
+            <div class="setup-img-wrap">
+              <div class="setup-badge-top ps4"><i class="fa-brands fa-playstation"></i> PS4 CLASSIC LOUNGE</div>
+              <!-- Real shop photo of gaming stations -->
+              <img src="assets/images/titan-interior-ps5.jpg" style="object-position: right center;" alt="PlayStation 4 station setup at Titan Gaming Hub">
+            </div>
+            <div class="setup-body">
+              <h3 class="setup-title">PlayStation 4</h3>
+              <p class="setup-summary">
+                Budget-friendly console gaming with an extensive library of world-renowned fighting, sports, and cooperative adventure games.
+              </p>
+              <ul class="setup-specs-list">
+                <li><i class="fa-solid fa-circle-check"></i> Affordable gaming sessions</li>
+                <li><i class="fa-solid fa-circle-check"></i> Single-player and multiplayer experiences</li>
+                <li><i class="fa-solid fa-circle-check"></i> Huge title catalog (Tekken, FC, WWE)</li>
+                <li><i class="fa-solid fa-circle-check"></i> DualShock 4 wireless controllers</li>
+              </ul>
+              <div class="setup-pricing-preview">
+                <div class="setup-rate-box">
+                  <span class="setup-rate-label">Rates Start At</span>
+                  <span class="setup-rate-val">₹50 <span>/ 30 min</span></span>
+                </div>
+                <button class="btn btn-outline btn-sm open-booking-modal" data-book-setup="PlayStation 4" data-book-duration="1 Hour">
+                  <i class="fa-brands fa-whatsapp"></i> BOOK PS4
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3: Racing Simulator -->
+          <div class="setup-card">
+            <div class="setup-img-wrap">
+              <div class="setup-badge-top racing"><i class="fa-solid fa-flag-checkered"></i> RACING SIMULATOR</div>
+              <!-- Real shop photo showing racing setup in lounge background -->
+              <img src="assets/images/titan-interior-ps5.jpg" style="object-position: 70% 30%;" alt="Racing Simulator setup at Titan Gaming Hub">
+            </div>
+            <div class="setup-body">
+              <h3 class="setup-title">Racing Simulator</h3>
+              <p class="setup-summary">
+                Get behind the wheel with realistic force feedback, responsive pedals, and an adrenaline-fueled motorsport cockpit.
+              </p>
+              <ul class="setup-specs-list">
+                <li><i class="fa-solid fa-circle-check"></i> Racing wheel experience</li>
+                <li><i class="fa-solid fa-circle-check"></i> Immersive driving simulation</li>
+                <li><i class="fa-solid fa-circle-check"></i> Dedicated racing gaming experience</li>
+                <li><i class="fa-solid fa-circle-check"></i> Precision steering and pedal control</li>
+              </ul>
+              <div class="setup-pricing-preview">
+                <div class="setup-rate-box">
+                  <span class="setup-rate-label">Rates Start At</span>
+                  <span class="setup-rate-val">₹70 <span>/ 30 min</span></span>
+                </div>
+                <button class="btn btn-primary btn-sm open-booking-modal" data-book-setup="Racing Simulator" data-book-type="Single Player" data-book-duration="1 Hour">
+                  <i class="fa-brands fa-whatsapp"></i> BOOK SIM
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         6. GAMES COLLECTION
+         ========================================================================== -->
+    <section id="games" class="section-spacing" style="background: rgba(13, 15, 23, 0.5);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag magenta">
+            <i class="fa-solid fa-layer-group"></i> BLOCKBUSTER TITLES
+          </div>
+          <h2 class="section-title">
+            GAMES <span class="text-gradient-cyan">COLLECTION</span>
+          </h2>
+          <p class="section-subtitle">
+            Dive into Delhi's favorite console titles. From intense 1v1 fighting battles and football rivalries to cinematic story masterpieces.
+          </p>
+        </div>
+
+        <div class="games-grid">
+          <!-- Game 1: GTA 6 (Featured Game — Largest visual prominence) -->
+          <div class="game-card game-featured-main">
+            <div class="game-thumb-box">
+              <div class="game-badge-tag hot"><i class="fa-solid fa-fire"></i> FEATURED GAME</div>
+              <img src="assets/images/game-gta6.jpg" alt="GTA 6 Featured Game">
+              <div class="game-overlay-gradient"></div>
+            </div>
+            <div class="game-info">
+              <div class="game-category">Open World Action • Flagship Experience</div>
+              <h3 class="game-title">GRAND THEFT AUTO VI</h3>
+              <p class="game-desc">
+                The pinnacle of open-world immersion. Return to the sun-soaked neon streets of Vice City in the most ambitious gaming release in history.
+              </p>
+              <div style="margin-top: 1rem;">
+                <button class="btn btn-primary btn-sm open-booking-modal" data-book-setup="PlayStation 5" data-book-duration="1 Hour">
+                  <i class="fa-brands fa-whatsapp"></i> ENQUIRE FOR GTA 6
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Game 2: EA SPORTS FC -->
+          <div class="game-card">
+            <div class="game-thumb-box">
+              <div class="game-badge-tag"><i class="fa-solid fa-users"></i> MULTIPLAYER HIT</div>
+              <img src="assets/images/game-eafc.jpg" alt="EA SPORTS FC at Titan Gaming Hub">
+              <div class="game-overlay-gradient"></div>
+            </div>
+            <div class="game-info">
+              <div class="game-category">Sports • Football • 1v1 &amp; 2v2</div>
+              <h4 class="game-title">EA SPORTS FC</h4>
+              <p class="game-desc">
+                The world’s game powered by HyperMotionV realism. Challenge your friends to intense local multiplayer derby matches.
+              </p>
+            </div>
+          </div>
+
+          <!-- Game 3: The Last of Us -->
+          <div class="game-card">
+            <div class="game-thumb-box">
+              <div class="game-badge-tag"><i class="fa-solid fa-trophy"></i> MASTERPIECE</div>
+              <img src="assets/images/game-last-of-us.jpg" alt="The Last of Us Part II Remastered">
+              <div class="game-overlay-gradient"></div>
+            </div>
+            <div class="game-info">
+              <div class="game-category">Cinematic Story • Survival Action</div>
+              <h4 class="game-title">THE LAST OF US</h4>
+              <p class="game-desc">
+                An unforgettable emotional journey with award-winning storytelling, visceral combat, and breathtaking graphical fidelity.
+              </p>
+            </div>
+          </div>
+
+          <!-- Game 4: Tekken 8 -->
+          <div class="game-card">
+            <div class="game-thumb-box">
+              <div class="game-badge-tag"><i class="fa-solid fa-hand-fist"></i> FIGHTING ARENA</div>
+              <img src="assets/images/game-tekken8.jpg" alt="Tekken 8 Tournament Fighter">
+              <div class="game-overlay-gradient"></div>
+            </div>
+            <div class="game-info">
+              <div class="game-category">Next-Gen Fighting • Arcade Action</div>
+              <h4 class="game-title">TEKKEN 8</h4>
+              <p class="game-desc">
+                Fist meets fate! Experience the aggressive new Heat system, bone-crushing combo strings, and unmatched competitive fights.
+              </p>
+            </div>
+          </div>
+
+          <!-- Game 5: WWE -->
+          <div class="game-card">
+            <div class="game-thumb-box">
+              <div class="game-badge-tag"><i class="fa-solid fa-ring"></i> MULTIPLAYER</div>
+              <img src="assets/images/game-wwe.jpg" alt="WWE 2K Showcase">
+              <div class="game-overlay-gradient"></div>
+            </div>
+            <div class="game-info">
+              <div class="game-category">Sports Entertainment • Royal Rumble</div>
+              <h4 class="game-title">WWE 2K</h4>
+              <p class="game-desc">
+                Step inside the squared circle with legendary superstars, signature finishers, and chaotic 4-player multiplayer cage battles.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         7. GAMING PRICE LIST
+         ========================================================================== -->
+    <section id="pricing" class="section-spacing pricing-section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag cyan">
+            <i class="fa-solid fa-tag"></i> TRANSPARENT RATES
+          </div>
+          <h2 class="section-title">
+            CHOOSE YOUR <span class="text-gradient-purple">GAMING EXPERIENCE</span>
+          </h2>
+          <p class="section-subtitle">
+            Unbeatable rates with zero hidden charges. Pick your console, choose solo grind or squad battle, and book directly via WhatsApp.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- CARD 1: PLAYSTATION 4 -->
+          <div class="pricing-card ps4-theme">
+            <div class="pricing-card-header">
+              <div class="pricing-card-icon">
+                <i class="fa-brands fa-playstation"></i>
+              </div>
+              <h3 class="pricing-card-title">PLAYSTATION 4</h3>
+              <p class="pricing-card-desc">Affordable console action for casual and competitive sessions</p>
+            </div>
+
+            <!-- Price Table -->
+            <div class="price-table">
+              <!-- Single Player Row -->
+              <div class="price-row-item">
+                <div class="price-type-col">
+                  <span class="price-type-name">Single Player</span>
+                  <span class="price-type-sub">1 Controller</span>
+                </div>
+                <div class="price-durations-col">
+                  <div class="duration-price-pill">
+                    <span class="duration-label">30 MIN</span>
+                    <span class="duration-cost">₹50</span>
+                  </div>
+                  <div class="duration-price-pill">
+                    <span class="duration-label">1 HOUR</span>
+                    <span class="duration-cost">₹80</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Multiplayer Row -->
+              <div class="price-row-item">
+                <div class="price-type-col">
+                  <span class="price-type-name">Multiplayer</span>
+                  <span class="price-type-sub">2+ Controllers</span>
+                </div>
+                <div class="price-durations-col">
+                  <div class="duration-price-pill">
+                    <span class="duration-label">30 MIN</span>
+                    <span class="duration-cost">₹100</span>
+                  </div>
+                  <div class="duration-price-pill">
+                    <span class="duration-label">1 HOUR</span>
+                    <span class="duration-cost">₹160</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Included Perks -->
+            <ul class="pricing-features-list">
+              <li><i class="fa-solid fa-check"></i> High-Definition TV Display</li>
+              <li><i class="fa-solid fa-check"></i> All PS4 Popular Titles Installed</li>
+              <li><i class="fa-solid fa-check"></i> Air-Conditioned Comfort Lounge</li>
+            </ul>
+
+            <div class="pricing-card-footer">
+              <button class="btn btn-outline" style="width: 100%; border-color: var(--neon-purple);" data-book-setup="PlayStation 4" data-book-type="Single Player" data-book-duration="1 Hour" data-direct-wa="true">
+                <i class="fa-brands fa-whatsapp"></i> BOOK NOW (PS4 • ₹80/hr)
+              </button>
+            </div>
+          </div>
+
+          <!-- CARD 2: PLAYSTATION 5 -->
+          <div class="pricing-card ps5-theme">
+            <div class="popular-badge">⚡ MOST POPULAR</div>
+            <div class="pricing-card-header">
+              <div class="pricing-card-icon">
+                <i class="fa-brands fa-playstation"></i>
+              </div>
+              <h3 class="pricing-card-title">PLAYSTATION 5</h3>
+              <p class="pricing-card-desc">Flagship next-generation gaming with 4K HDR &amp; high refresh rate</p>
+            </div>
+
+            <!-- Price Table -->
+            <div class="price-table">
+              <!-- Single Player Row -->
+              <div class="price-row-item">
+                <div class="price-type-col">
+                  <span class="price-type-name">Single Player</span>
+                  <span class="price-type-sub">1 DualSense</span>
+                </div>
+                <div class="price-durations-col">
+                  <div class="duration-price-pill">
+                    <span class="duration-label">30 MIN</span>
+                    <span class="duration-cost">₹70</span>
+                  </div>
+                  <div class="duration-price-pill">
+                    <span class="duration-label">1 HOUR</span>
+                    <span class="duration-cost">₹100</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Multiplayer Row -->
+              <div class="price-row-item">
+                <div class="price-type-col">
+                  <span class="price-type-name">Multiplayer</span>
+                  <span class="price-type-sub">2+ DualSense</span>
+                </div>
+                <div class="price-durations-col">
+                  <div class="duration-price-pill">
+                    <span class="duration-label">30 MIN</span>
+                    <span class="duration-cost">₹140</span>
+                  </div>
+                  <div class="duration-price-pill">
+                    <span class="duration-label">1 HOUR</span>
+                    <span class="duration-cost">₹180</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Included Perks -->
+            <ul class="pricing-features-list">
+              <li><i class="fa-solid fa-check"></i> Ultra-Fast PS5 SSD Loading</li>
+              <li><i class="fa-solid fa-check"></i> DualSense Haptic Feedback &amp; Triggers</li>
+              <li><i class="fa-solid fa-check"></i> 4K High Refresh Display Arena</li>
+            </ul>
+
+            <div class="pricing-card-footer">
+              <button class="btn btn-cyan" style="width: 100%;" data-book-setup="PlayStation 5" data-book-type="Single Player" data-book-duration="1 Hour" data-direct-wa="true">
+                <i class="fa-brands fa-whatsapp"></i> BOOK NOW (PS5 • ₹100/hr)
+              </button>
+            </div>
+          </div>
+
+          <!-- CARD 3: RACING SIMULATOR -->
+          <div class="pricing-card racing-theme">
+            <div class="pricing-card-header">
+              <div class="pricing-card-icon">
+                <i class="fa-solid fa-gauge-high"></i>
+              </div>
+              <h3 class="pricing-card-title">RACING SIMULATOR</h3>
+              <p class="pricing-card-desc">Realistic force feedback steering wheel and pedals cockpit</p>
+            </div>
+
+            <!-- Price Table -->
+            <div class="price-table">
+              <!-- Racing Wheel Row -->
+              <div class="price-row-item">
+                <div class="price-type-col">
+                  <span class="price-type-name">Racing Wheel</span>
+                  <span class="price-type-sub">Wheel &amp; Pedals</span>
+                </div>
+                <div class="price-durations-col">
+                  <div class="duration-price-pill">
+                    <span class="duration-label">30 MIN</span>
+                    <span class="duration-cost">₹70</span>
+                  </div>
+                  <div class="duration-price-pill">
+                    <span class="duration-label">1 HOUR</span>
+                    <span class="duration-cost">₹100</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Racing Wheel Info Highlight -->
+              <div class="price-row-item" style="background: rgba(255, 43, 214, 0.05); border-color: rgba(255, 43, 214, 0.2);">
+                <div class="price-type-col">
+                  <span class="price-type-name" style="color: var(--neon-magenta);">Pro Cockpit Rig</span>
+                  <span class="price-type-sub">True-to-life Motorsport Simulator</span>
+                </div>
+                <div style="font-size: 0.75rem; color: var(--neon-magenta); font-family: var(--font-heading);">
+                  PURE IMMERSION
+                </div>
+              </div>
+            </div>
+
+            <!-- Included Perks -->
+            <ul class="pricing-features-list">
+              <li><i class="fa-solid fa-check"></i> Realistic Force Feedback Physics</li>
+              <li><i class="fa-solid fa-check"></i> Authentic Pedals &amp; Paddle Shifters</li>
+              <li><i class="fa-solid fa-check"></i> Dedicated Driving Station in Lounge</li>
+            </ul>
+
+            <div class="pricing-card-footer">
+              <button class="btn btn-primary" style="width: 100%;" data-book-setup="Racing Simulator" data-book-type="Single Player" data-book-duration="1 Hour" data-direct-wa="true">
+                <i class="fa-brands fa-whatsapp"></i> BOOK NOW (SIM • ₹100/hr)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Quick Session Calculator -->
+        <div class="pricing-calculator-box">
+          <div class="calc-info">
+            <h4><i class="fa-solid fa-calculator" style="color: var(--neon-purple); margin-right: 0.5rem;"></i> PLAN YOUR SESSION &amp; ESTIMATE COST</h4>
+            <p>Select your gaming rig and duration to see the exact price, then send an instant WhatsApp booking enquiry.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1rem;">
+            <select id="calcSetup" class="form-select" style="padding: 0.55rem 0.9rem; font-size: 0.85rem;">
+              <option value="ps5">PlayStation 5</option>
+              <option value="ps4">PlayStation 4</option>
+              <option value="racing">Racing Simulator</option>
+            </select>
+            <select id="calcType" class="form-select" style="padding: 0.55rem 0.9rem; font-size: 0.85rem;">
+              <option value="single">Single Player</option>
+              <option value="multi">Multiplayer</option>
+            </select>
+            <select id="calcDuration" class="form-select" style="padding: 0.55rem 0.9rem; font-size: 0.85rem;">
+              <option value="30m">30 Minutes</option>
+              <option value="1h" selected>1 Hour</option>
+              <option value="2h">2 Hours</option>
+            </select>
+            <div style="font-family: var(--font-heading); font-size: 1.6rem; font-weight: 800; color: var(--neon-blue); min-width: 90px; text-align: center;" id="calcEstimatedCost">
+              ₹100
+            </div>
+            <button id="calcBookBtn" class="btn btn-whatsapp btn-sm">
+              <i class="fa-brands fa-whatsapp"></i> BOOK ON WHATSAPP
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         8. PREMIUM GAMING EXPERIENCE ("MORE THAN JUST GAMING.")
+         ========================================================================== -->
+    <section id="experience" class="section-spacing" style="background: rgba(13, 15, 23, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag magenta">
+            <i class="fa-solid fa-crown"></i> ELITE AMENITIES
+          </div>
+          <h2 class="section-title">
+            MORE THAN <span class="text-gradient-cyan">JUST GAMING.</span>
+          </h2>
+          <p class="section-subtitle">
+            Every detail is curated to deliver an esports lounge atmosphere where players can unwind, compete, and level up.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Facility 1: Premium Gaming Setups -->
+          <div class="experience-card">
+            <div class="experience-icon-wrap">
+              <i class="fa-solid fa-microchip"></i>
+            </div>
+            <h3 class="experience-card-title">Premium Gaming Setups</h3>
+            <p class="experience-card-desc">
+              State-of-the-art console setups with pristine displays, low-latency cables, and pristine controllers maintained daily for flawless competitive performance.
+            </p>
+          </div>
+
+          <!-- Facility 2: Friendly Gaming Environment -->
+          <div class="experience-card">
+            <div class="experience-icon-wrap">
+              <i class="fa-solid fa-users"></i>
+            </div>
+            <h3 class="experience-card-title">Friendly Gaming Environment</h3>
+            <p class="experience-card-desc">
+              A welcoming, vibrant community space for casual gamers, squads, and competitive fighters in Uttam Nagar. Friendly staff always ready to assist.
+            </p>
+          </div>
+
+          <!-- Facility 3: Comfortable Gaming Experience -->
+          <div class="experience-card">
+            <div class="experience-icon-wrap">
+              <i class="fa-solid fa-couch"></i>
+            </div>
+            <h3 class="experience-card-title">Comfortable Gaming Experience</h3>
+            <p class="experience-card-desc">
+              Plush leather recliners, oversized beanbags, fully air-conditioned interiors, and immersive ambient blue LED lighting built for long marathon sessions.
+            </p>
+          </div>
+
+          <!-- Facility 4: Cold Drinks Available -->
+          <div class="experience-card">
+            <div class="experience-icon-wrap" style="color: var(--neon-blue); border-color: rgba(0, 217, 255, 0.3); background: rgba(0, 217, 255, 0.1);">
+              <i class="fa-solid fa-wine-bottle"></i>
+            </div>
+            <h3 class="experience-card-title">Cold Drinks Available</h3>
+            <p class="experience-card-desc">
+              Dedicated in-house beverage refrigerator stocked with chilled energy drinks, sodas, and refreshments so you never run out of stamina mid-match.
+            </p>
+          </div>
+
+          <!-- Facility 5: PS4 & PS5 Gaming -->
+          <div class="experience-card">
+            <div class="experience-icon-wrap" style="color: var(--neon-purple); border-color: rgba(168, 85, 247, 0.3); background: rgba(168, 85, 247, 0.1);">
+              <i class="fa-brands fa-playstation"></i>
+            </div>
+            <h3 class="experience-card-title">PS4 &amp; PS5 Gaming</h3>
+            <p class="experience-card-desc">
+              Extensive multi-generation library covering the latest AAA launches, sporting championships, co-op adventures, and timeless couch multiplayer games.
+            </p>
+          </div>
+
+          <!-- Facility 6: Dedicated Racing Simulator -->
+          <div class="experience-card">
+            <div class="experience-icon-wrap" style="color: var(--neon-magenta); border-color: rgba(255, 43, 214, 0.3); background: rgba(255, 43, 214, 0.1);">
+              <i class="fa-solid fa-gauge-high"></i>
+            </div>
+            <h3 class="experience-card-title">Dedicated Racing Simulator</h3>
+            <p class="experience-card-desc">
+              An authentic motorsport setup equipped with a high-torque racing steering wheel, pedal set, and immersive cockpit feel for racing enthusiasts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         9. REAL SHOP GALLERY
+         ========================================================================== -->
+    <section id="gallery" class="section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag cyan">
+            <i class="fa-solid fa-camera"></i> 100% AUTHENTIC PHOTOGRAPHS
+          </div>
+          <h2 class="section-title">
+            REAL SHOP <span class="text-gradient-purple">GALLERY</span>
+          </h2>
+          <p class="section-subtitle">
+            See the actual gaming lounges, setups, console stations, and exterior storefront before you visit. Click any photo to expand into the high-res lightbox.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="gallery-filter-tabs">
+          <button class="gallery-tab-btn active" data-filter="all">All Photos</button>
+          <button class="gallery-tab-btn" data-filter="setups">Gaming Setups</button>
+          <button class="gallery-tab-btn" data-filter="stations">PlayStation Stations</button>
+          <button class="gallery-tab-btn" data-filter="simulator">Racing Simulator</button>
+          <button class="gallery-tab-btn" data-filter="interior">Gaming Lounge Interior</button>
+          <button class="gallery-tab-btn" data-filter="experience">Overall Shop Experience</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+          <!-- Item 1: Real Interior PS5 Lounge -->
+          <div class="gallery-item" data-category="setups stations interior experience">
+            <img src="assets/images/titan-interior-ps5.jpg" alt="Titan Gaming Hub Interior Setup with PS5 and Leather Lounges">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-tag">Interior &amp; PS5 Stations</span>
+              <h4 class="gallery-item-title">Main Gaming Lounge &amp; PS5 Station</h4>
+            </div>
+          </div>
+
+          <!-- Item 2: Real Storefront GTA 6 Entrance Wrap -->
+          <div class="gallery-item" data-category="experience">
+            <img src="assets/images/titan-front-gta6.jpg" alt="Titan Gaming Hub Storefront with GTA 6 Wrap and Price Poster">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-tag">Storefront Entrance</span>
+              <h4 class="gallery-item-title">GTA 6 Facade &amp; Neon Lightbox</h4>
+            </div>
+          </div>
+
+          <!-- Item 3: Real Storefront Tekken 8 Entrance Wrap -->
+          <div class="gallery-item" data-category="experience">
+            <img src="assets/images/titan-front-tekken.jpg" alt="Titan Gaming Hub Storefront with Tekken 8 Wrap and Lightbox Sign">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-tag">Storefront Entrance</span>
+              <h4 class="gallery-item-title">Tekken 8 Glass Entrance &amp; Signboard</h4>
+            </div>
+          </div>
+
+          <!-- Item 4: Real Interior Perspective — Racing Simulator Station -->
+          <div class="gallery-item" data-category="setups simulator interior">
+            <img src="assets/images/titan-interior-ps5.jpg" style="object-position: 75% 25%;" alt="Dedicated Racing Simulator Wheel Setup at Titan Gaming Hub">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-tag">Racing Simulator</span>
+              <h4 class="gallery-item-title">Dedicated Racing Wheel Station</h4>
+            </div>
+          </div>
+
+          <!-- Item 5: Real Interior Perspective — Leather Sofas & Refreshment Bar -->
+          <div class="gallery-item" data-category="interior experience">
+            <img src="assets/images/titan-interior-ps5.jpg" style="object-position: 85% 70%;" alt="Comfort Leather Seating and Cold Drinks Refrigerator at Titan Gaming Hub">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-tag">Lounge Interior</span>
+              <h4 class="gallery-item-title">Luxury Seating &amp; Beverage Chiller</h4>
+            </div>
+          </div>
+
+          <!-- Item 6: Real Interior Perspective — PS5 Console & Ambient Lighting -->
+          <div class="gallery-item" data-category="setups stations interior">
+            <img src="assets/images/titan-interior-ps5.jpg" style="object-position: 45% 45%;" alt="PlayStation 5 Console Under Neon Lighting at Titan Gaming Hub">
+            <div class="gallery-zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+            <div class="gallery-item-overlay">
+              <span class="gallery-item-tag">PlayStation Stations</span>
+              <h4 class="gallery-item-title">PS5 Console Station &amp; Wall Art</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightboxModal" class="lightbox-modal">
+      <div class="lightbox-content">
+        <button id="lightboxClose" class="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <button id="lightboxPrev" class="lightbox-prev" aria-label="Previous Photo"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-img-wrap">
+          <img id="lightboxImg" src="" alt="Expanded View">
+        </div>
+        <button id="lightboxNext" class="lightbox-next" aria-label="Next Photo"><i class="fa-solid fa-chevron-right"></i></button>
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+      </div>
+    </div>
+
+    <!-- ==========================================================================
+         10. CUSTOMER REVIEWS ("WHAT OUR GAMERS SAY")
+         ========================================================================== -->
+    <section id="reviews" class="section-spacing" style="background: rgba(13, 15, 23, 0.4);">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag magenta">
+            <i class="fa-solid fa-star"></i> VERIFIED GAMER FEEDBACK
+          </div>
+          <h2 class="section-title">
+            WHAT OUR <span class="text-gradient-cyan">GAMERS SAY</span>
+          </h2>
+          <p class="section-subtitle">
+            Authentic 5-star experiences from players who grind, compete, and celebrate victories at Titan Gaming Hub.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <!-- Review 1: Ashish Yadav -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Good hospitality, good gaming setup, overall perfect for going."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">AY</div>
+              <div class="author-info">
+                <span class="author-name">Ashish Yadav</span>
+                <span class="author-badge"><i class="fa-solid fa-circle-check"></i> Verified Gamer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 2: KARMVEER Singh -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Best gaming zone. High-end specs, comfortable seating, aur affordable pricing. Gaming session ke liye perfect spot hai. Ek baar zaroor visit karein."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" style="border-color: var(--neon-blue);">KS</div>
+              <div class="author-info">
+                <span class="author-name">KARMVEER Singh</span>
+                <span class="author-badge"><i class="fa-solid fa-circle-check"></i> Verified Gamer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 3: Munesh Yadav -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Very nice gaming zone in this area very cheap and affordable price for every players food drinks also available."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" style="border-color: var(--neon-magenta);">MY</div>
+              <div class="author-info">
+                <span class="author-name">Munesh Yadav</span>
+                <span class="author-badge"><i class="fa-solid fa-circle-check"></i> Verified Gamer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 4: DOLVIK -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "This is really awesome ambiance, wellness and cleanliness. All the popular games are available here. My personal experience is wow. This is best Gaming hub In Uttam Nagar areas."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" style="border-color: var(--neon-purple);">D</div>
+              <div class="author-info">
+                <span class="author-name">DOLVIK</span>
+                <span class="author-badge"><i class="fa-solid fa-circle-check"></i> Verified Gamer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 5: Ritik Kumar -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Good experience."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" style="border-color: var(--neon-blue);">RK</div>
+              <div class="author-info">
+                <span class="author-name">Ritik Kumar</span>
+                <span class="author-badge"><i class="fa-solid fa-circle-check"></i> Verified Gamer</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Review 6: Yash K -->
+          <div class="review-card">
+            <div class="review-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-quote">
+              "Very nice experience."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar" style="border-color: var(--neon-magenta);">YK</div>
+              <div class="author-info">
+                <span class="author-name">Yash K</span>
+                <span class="author-badge"><i class="fa-solid fa-circle-check"></i> Verified Gamer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         11. LOCATION & CONTACT SECTION
+         ========================================================================== -->
+    <section id="contact" class="section-spacing">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag cyan">
+            <i class="fa-solid fa-map-location-dot"></i> VISIT TITAN GAMING HUB
+          </div>
+          <h2 class="section-title">
+            FIND YOUR NEXT <span class="text-gradient-purple">GAMING DESTINATION</span>
+          </h2>
+          <p class="section-subtitle">
+            Conveniently situated near Tikona Park in Uttam Nagar East. Drop in for a quick match or book your preferred station in advance.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Left Column: Business Details & Click-to-Action -->
+          <div class="contact-card">
+            <div class="contact-details-list">
+              <!-- Address -->
+              <div class="contact-item">
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-text-box">
+                  <h4>Shop Address</h4>
+                  <p>Shop No. 1, Property A, Near Tikona Park, Block D, Uttam Nagar East, Uttam Nagar, Delhi, 110059.</p>
+                </div>
+              </div>
+
+              <!-- Opening Hours -->
+              <div class="contact-item hours-item">
+                <div class="contact-icon-box">
+                  <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="contact-text-box">
+                  <h4>Opening Hours</h4>
+                  <p><strong style="color: #34D399;">Monday – Sunday:</strong> 10:00 AM – 10:00 PM (Open All 7 Days)</p>
+                </div>
+              </div>
+
+              <!-- Contact Numbers with Click-to-Call -->
+              <div class="contact-item">
+                <div class="contact-icon-box" style="background: rgba(255, 43, 214, 0.12); border-color: var(--border-neon-magenta); color: var(--neon-magenta);">
+                  <i class="fa-solid fa-phone"></i>
+                </div>
+                <div class="contact-text-box">
+                  <h4>Direct Phone Lines</h4>
+                  <p style="margin-bottom: 0.5rem;">Tap to call for instantaneous inquiries or station bookings:</p>
+                  <div class="phone-action-group">
+                    <a href="tel:9785466532" class="phone-pill-link">
+                      <i class="fa-solid fa-phone-volume" style="color: var(--neon-purple);"></i> +91 9785466532
+                    </a>
+                    <a href="tel:9376957513" class="phone-pill-link">
+                      <i class="fa-solid fa-phone-volume" style="color: var(--neon-blue);"></i> +91 9376957513
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Action Buttons: WhatsApp & Instagram -->
+            <div class="contact-button-row">
+              <button class="btn btn-whatsapp open-booking-modal" style="flex: 1;">
+                <i class="fa-brands fa-whatsapp"></i> WHATSAPP BOOKING
+              </button>
+              <a href="https://www.instagram.com/titan_gaming__hub/" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="border-color: var(--neon-magenta); color: var(--neon-magenta);">
+                <i class="fa-brands fa-instagram"></i> INSTAGRAM
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Embedded Map & Directions -->
+          <div class="map-container-box">
+            <iframe 
+              src="https://maps.google.com/maps?q=Shop%20No.%201,%20Property%20A,%20Near%20Tikona%20Park,%20Block%20D,%20Uttam%20Nagar%20East,%20Uttam%20Nagar,%20Delhi,%20110059&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+              loading="lazy" 
+              allowfullscreen 
+              title="Titan Gaming Hub Location Map"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+            <div class="map-floating-overlay">
+              <div class="map-floating-info">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                <div class="map-floating-text">
+                  <h5>TITAN GAMING HUB</h5>
+                  <span>Block D, Uttam Nagar East, Delhi</span>
+                </div>
+              </div>
+              <a href="https://maps.google.com/?q=Shop+No.+1,+Property+A,+Near+Tikona+Park,+Block+D,+Uttam+Nagar+East,+Uttam+Nagar,+Delhi,+110059" target="_blank" rel="noopener noreferrer" class="btn btn-cyan btn-sm">
+                <i class="fa-solid fa-diamond-turn-right"></i> GET DIRECTIONS
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       12. INTERACTIVE WHATSAPP BOOKING MODAL
+       ========================================================================== -->
+  <div id="bookingModal" class="booking-modal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="booking-modal-dialog">
+      <div class="booking-modal-header">
+        <h3 id="bookingModalTitle">
+          <i class="fa-brands fa-whatsapp" style="color: #10B981; margin-right: 0.5rem;"></i> BOOK YOUR SESSION
+        </h3>
+        <button id="bookingModalClose" class="booking-modal-close" aria-label="Close Booking Dialog">&times;</button>
+      </div>
+
+      <form id="bookingEnquiryForm">
+        <div class="booking-modal-body">
+          <div class="form-group">
+            <label class="form-label" for="bookingSetup">Gaming Setup</label>
+            <select id="bookingSetup" class="form-select" required>
+              <option value="PlayStation 5">PlayStation 5 (4K Next-Gen)</option>
+              <option value="PlayStation 4">PlayStation 4 (Classic Lounge)</option>
+              <option value="Racing Simulator">Racing Simulator (Steering Wheel Rig)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="bookingType">Gaming Type</label>
+            <select id="bookingType" class="form-select" required>
+              <option value="Single Player">Single Player (Solo Grind)</option>
+              <option value="Multiplayer">Multiplayer (Co-op / 1v1 Battle)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="bookingDuration">Session Duration</label>
+            <select id="bookingDuration" class="form-select" required>
+              <option value="30 Minutes">30 Minutes</option>
+              <option value="1 Hour" selected>1 Hour</option>
+              <option value="2 Hours">2 Hours</option>
+              <option value="3+ Hours">3+ Hours (Marathon)</option>
+            </select>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label class="form-label" for="bookingDate">Preferred Date</label>
+              <input type="date" id="bookingDate" class="form-input" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="bookingTime">Preferred Time</label>
+              <select id="bookingTime" class="form-select">
+                <option value="10:00 AM - 12:00 PM">Morning (10 AM - 12 PM)</option>
+                <option value="12:00 PM - 03:00 PM">Afternoon (12 PM - 3 PM)</option>
+                <option value="03:00 PM - 06:00 PM">Evening (3 PM - 6 PM)</option>
+                <option value="06:00 PM - 08:00 PM" selected>Prime Time (6 PM - 8 PM)</option>
+                <option value="08:00 PM - 10:00 PM">Late Night (8 PM - 10 PM)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="booking-summary-pill">
+            <i class="fa-solid fa-circle-info" style="color: var(--neon-blue); margin-right: 0.35rem;"></i>
+            <strong>Booking Enquiry:</strong> This generates a formatted WhatsApp enquiry sent directly to Titan Gaming Hub (+91 9785466532). Our team will immediately verify station availability and confirm your slot.
+          </div>
+        </div>
+
+        <div class="booking-modal-footer">
+          <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+            <i class="fa-brands fa-whatsapp"></i> SEND BOOKING ON WHATSAPP
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <div class="floating-whatsapp-widget" title="Quick WhatsApp Booking">
+    <button class="floating-whatsapp-btn open-booking-modal" aria-label="WhatsApp Quick Contact">
+      <i class="fa-brands fa-whatsapp"></i>
+    </button>
+  </div>
+
+  <!-- ==========================================================================
+       14. FOOTER
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Tagline -->
+        <div class="footer-brand">
+          <a href="#home" class="brand-link">
+            <div class="brand-logo-wrap">
+              <img src="assets/images/titan-logo.jpg" alt="Titan Gaming Hub Official Logo" class="brand-logo-img">
+            </div>
+            <div class="brand-info">
+              <div class="brand-title">TITAN <span>GAMING</span> HUB</div>
+              <div class="brand-tagline">Uttam Nagar • Delhi</div>
+            </div>
+          </a>
+          <div class="footer-tagline-quote">
+            "Play. Compete. Experience. Repeat."
+          </div>
+          <p class="footer-about-text">
+            West Delhi's premier cyberpunk gaming café featuring next-generation consoles, esports tournaments, racing simulation, and a welcoming community atmosphere.
+          </p>
+          <div class="footer-social-row">
+            <a href="https://www.instagram.com/titan_gaming__hub/" target="_blank" rel="noopener noreferrer" class="social-icon-btn instagram" aria-label="Instagram">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/919785466532" target="_blank" rel="noopener noreferrer" class="social-icon-btn whatsapp" aria-label="WhatsApp">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="tel:9785466532" class="social-icon-btn" aria-label="Phone">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div>
+          <h4 class="footer-col-title">QUICK LINKS</h4>
+          <ul class="footer-nav-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#featured-game">GTA 6 Special Showcase</a></li>
+            <li><a href="#setups">Gaming Setups &amp; Consoles</a></li>
+            <li><a href="#games">Games Collection</a></li>
+            <li><a href="#pricing">Gaming Price List</a></li>
+            <li><a href="#experience">Lounge Amenities</a></li>
+            <li><a href="#gallery">Real Shop Gallery</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Operating Hours -->
+        <div>
+          <h4 class="footer-col-title">OPENING HOURS</h4>
+          <div class="footer-contact-info">
+            <div class="footer-contact-row">
+              <i class="fa-solid fa-calendar-check"></i>
+              <div>
+                <strong style="color: #FFF;">Monday – Sunday</strong><br>
+                <span>10:00 AM – 10:00 PM</span><br>
+                <small style="color: #34D399;">Open All 7 Days a Week</small>
+              </div>
+            </div>
+            <div class="footer-contact-row" style="margin-top: 0.5rem;">
+              <i class="fa-solid fa-shield-cat"></i>
+              <div>
+                <strong style="color: #FFF;">Walk-ins &amp; Bookings</strong><br>
+                <span>Walk-ins welcome, advance booking recommended for peak hours.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Col 4: Shop Location & Direct Contacts -->
+        <div>
+          <h4 class="footer-col-title">SHOP LOCATION</h4>
+          <div class="footer-contact-info">
+            <div class="footer-contact-row">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Shop No. 1, Property A, Near Tikona Park, Block D, Uttam Nagar East, Uttam Nagar, Delhi, 110059.</span>
+            </div>
+            <div class="footer-contact-row">
+              <i class="fa-solid fa-phone"></i>
+              <div>
+                <a href="tel:9785466532" style="color: var(--text-white); font-weight: 700;">+91 9785466532</a><br>
+                <a href="tel:9376957513" style="color: var(--text-white); font-weight: 700;">+91 9376957513</a>
+              </div>
+            </div>
+            <div class="footer-contact-row">
+              <i class="fa-brands fa-whatsapp" style="color: #10B981;"></i>
+              <a href="https://wa.me/919785466532" target="_blank" rel="noopener noreferrer" style="color: #10B981; font-weight: 700;">WhatsApp Booking: 9785466532</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright Bar -->
+      <div class="footer-bottom">
+        <div>
+          © 2026 Titan Gaming Hub. All Rights Reserved.
+        </div>
+        <div style="display: flex; gap: 1.5rem;">
+          <span>Designed with Cyberpunk Precision</span>
+          <a href="#home" style="color: var(--neon-blue);">Back to Top <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript Engine -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
